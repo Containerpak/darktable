@@ -4,7 +4,7 @@
   "name": "darktable",
   "description": "Develop and manage raw photographs.",
   "version": "5.6.1",
-  "image": "ghcr.io/containerpak/darktable@sha256:c008aa6cff6612a59f5356314ae3956fb5e83f35540eed61f679c1b4ddf296c0",
+  "image": "ghcr.io/containerpak/darktable@sha256:2f77a9dde18f3ce4171831a9a18d45bbd0de353a1783d69d982e519aecbbefc6",
   "binaries": [
     "/usr/bin/darktable"
   ],
